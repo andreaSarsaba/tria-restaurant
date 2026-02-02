@@ -1,0 +1,41 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: lavender;
+display: flex;
+flex-direction: column;
+align-items: center;
+min-height: 100vh;
+}
+
+nav {
+background-color: #281e3b;
+padding: 15px;
+text-align: center;
+width: 100%;
+
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: bold;
+
+}
+
+nav a:hover {
+color: #e66ee6;
+}
+
+.page {
+background-color: white;
+margin: 50px auto;
+padding: 40px;
+width: 80%;
+max-width: 600px;
+border-radius: 15px;
+border: 2px solid #8a2be2;
+text-align: center;
+box-shadow: 0 8px 20px rgba(161, 94, 224, 0.2);
+}
